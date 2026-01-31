@@ -1,9 +1,9 @@
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import type { LucideIcon } from 'lucide-react';
-import { Droplets, Sparkles, Stethoscope, Tooth } from 'lucide-react';
+import { Droplets, Sparkles, Stethoscope } from 'lucide-react';
 
 type Service = {
-  icon: LucideIcon;
+  icon: LucideIcon | 'Tooth';
   title: string;
   description: string;
   price: string;
@@ -23,7 +23,7 @@ export const services: Service[] = [
     price: 'A partir de R$ 800',
   },
   {
-    icon: Tooth,
+    icon: 'Tooth',
     title: 'Implantes Dentários',
     description: 'Soluções permanentes e de aparência natural para substituir dentes perdidos.',
     price: 'Consulte-nos',
